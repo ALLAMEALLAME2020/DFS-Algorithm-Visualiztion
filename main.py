@@ -177,7 +177,7 @@ def BFS():
         for event in pygame.event.get():
             if event.type == pygame.KEYDOWN:
                 if event.key == pygame.K_d:
-                    print(f'{Style.BRIGHT}{Fore.CYAN}Pressed (D)')
+                    print(f'{Style.BRIGHT}{Fore.CYAN}[K] Pressed (D)')
                     query = []
                     Vallid_Cells = []
                     return
@@ -280,10 +280,10 @@ while running:
                 print(f'{Style.BRIGHT}{Fore.CYAN}[K] Pressed (Q)')
                 running = 0 # close the game after pressing Q
             elif event.key == pygame.K_c:
-                print(f'{Style.BRIGHT}{Fore.CYAN}Pressed (C)')
+                print(f'{Style.BRIGHT}{Fore.CYAN}[K] Pressed (C)')
                 ClearTheMap()
             elif event.key == pygame.K_s:
-                print(f'{Style.BRIGHT}{Fore.CYAN}Pressed (S)')  # Check If Ther is a start and end cells in the map
+                print(f'{Style.BRIGHT}{Fore.CYAN}[K] Pressed (S)')  # Check If Ther is a start and end cells in the map
                 CheckTheMap()
                 
             elif event.key == pygame.K_g:
